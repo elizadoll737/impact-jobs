@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-18T01:00:06+00:00",
+ "updated": "2026-11-25T01:11:08+00:00",
  "sources": {
   "ImpactAlpha": {
-   "last_success": "2026-11-18T01:00:06+00:00",
+   "last_success": "2026-11-25T01:11:08+00:00",
    "ok": true,
-   "count": 132
+   "count": 133
   },
   "Impact Capital Managers": {
-   "last_success": "2026-11-18T01:00:06+00:00",
+   "last_success": "2026-11-25T01:11:08+00:00",
    "ok": true,
    "count": 28
   },
   "CDFI Job Bank": {
    "last_success": "2026-11-18T01:00:06+00:00",
-   "ok": true,
+   "ok": false,
    "count": 119
   },
   "Impactpool": {
@@ -23,6 +23,409 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior Manager, Sustainability Finance & Capital Mobilisation",
+   "organization": "Unilever",
+   "location": "London or Rotterdam",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/senior-manager-sustainability-finance-capital-mobilisation/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Senior Climate Researcher & Grantmaker",
+   "organization": "Founders Pledge",
+   "location": "New York",
+   "remote": true,
+   "salary": "$175,000",
+   "type": "Full Time",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/senior-climate-researcher-grantmaker/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Associate – Market Development and Impact (Pacific)",
+   "organization": "Camco",
+   "location": "Greater Sydney Area",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/associate-market-development-and-impact-pacific/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Mental & Brain Health Tech Analyst Intern",
+   "organization": "Telos Impact",
+   "location": "Brussels, Belgium",
+   "remote": true,
+   "salary": "€1,250",
+   "type": "Internship",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/mental-brain-health-tech-analyst-intern/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Impact Manager",
+   "organization": "Acumen",
+   "location": "Mumbai, India",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/impact-manager-academy/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Senior Associate, Acumen Academy Fellows Program",
+   "organization": "Acumen",
+   "location": "Bangalore, India",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/senior-associate-acumen-academy-fellows-program/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Investment Manager",
+   "organization": "Acumen",
+   "location": "Bengaluru, India",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/investment-manager-15/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Director – Investments (Impact Investing)",
+   "organization": "Arthan",
+   "location": "Bengaluru, Karnataka",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-24",
+   "url": "https://impactalpha.com/job/director-investments-impact-investing/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Climate & Infrastructure Capital, Associate Director, Portfolio",
+   "organization": "Allied Irish Bank",
+   "location": "Dublin, Ireland",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-23",
+   "url": "https://impactalpha.com/job/climate-infrastructure-capital-associate-director-portfolio/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Senior Associate, Financing Real Economy Transformation (Sustainable Finance)",
+   "organization": "World Economic Forum",
+   "location": "Geneva",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-23",
+   "url": "https://impactalpha.com/job/senior-associate-financing-real-economy-transformation-sustainable-finance/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Intern Communications in Green Finance",
+   "organization": "WWF (World Wildlife Fund)",
+   "location": "Zeist, Netherlands",
+   "remote": false,
+   "salary": "€550",
+   "type": "Full Time",
+   "posted": "2026-11-23",
+   "url": "https://impactalpha.com/job/intern-communications-in-green-finance/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Associate – Impact",
+   "organization": "NY Green Bank",
+   "location": "New York City",
+   "remote": false,
+   "salary": "$100,000 - $120,000",
+   "type": "Full Time",
+   "posted": "2026-11-23",
+   "url": "https://impactalpha.com/job/associate-impact/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Lab Catalyst – Director Level",
+   "organization": "The ImPact",
+   "location": "Global (London preferred)",
+   "remote": true,
+   "salary": "$130,000 - $200,000",
+   "type": "Full Time",
+   "posted": "2026-11-23",
+   "url": "https://impactalpha.com/job/lab-catalyst-director-level/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Head of Social Investment",
+   "organization": "Henry Smith Foundation",
+   "location": "Central London",
+   "remote": false,
+   "salary": "£95,000 - £110,000",
+   "type": "Full Time",
+   "posted": "2026-11-23",
+   "url": "https://impactalpha.com/job/head-of-social-investment-2/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Investment Director – Climate Tech",
+   "organization": "Sagana Capital",
+   "location": "Remote - India",
+   "remote": true,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-20",
+   "url": "https://impactalpha.com/job/investment-director-climate-tech-2/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Chief Finance and Operations Officer",
+   "organization": "Foundation for Food & Agriculture Research",
+   "location": "USA",
+   "remote": true,
+   "salary": "$280,000 - $320,000",
+   "type": "Full Time",
+   "posted": "2026-11-20",
+   "url": "https://impactalpha.com/job/chief-finance-and-operations-officer-2/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "General Manager (CEO – IDB Invest)",
+   "organization": "IDB Invest",
+   "location": "Washington, DC",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-20",
+   "url": "https://impactalpha.com/job/general-manager-ceo-idb-invest/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Director, Events & Conferences",
+   "organization": "Global Impact Investing Network, Inc. (GIIN)",
+   "location": "New York, New York",
+   "remote": false,
+   "salary": "$140,000 - $160,000",
+   "type": "Full Time",
+   "posted": "2026-11-20",
+   "url": "https://impactalpha.com/job/director-events-conferences/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Winter Associate",
+   "organization": "Buoyant Ventures",
+   "location": "Chicago, IL",
+   "remote": true,
+   "salary": "",
+   "type": "Internship",
+   "posted": "2026-11-20",
+   "url": "https://impactalpha.com/job/winter-associate/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Operations Manager",
+   "organization": "Religious Communities Impact Fund (RCIF)",
+   "location": "Santa Fe/Albuquerque, NM preferred",
+   "remote": true,
+   "salary": "$72,000 - $95,000",
+   "type": "Full Time",
+   "posted": "2026-11-20",
+   "url": "https://impactalpha.com/job/operations-manager-2/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Ecosystem Director",
+   "organization": "Collective Action for Just Finance",
+   "location": "Remote",
+   "remote": true,
+   "salary": "$150,000",
+   "type": "Part Time",
+   "posted": "2026-11-20",
+   "url": "https://impactalpha.com/job/ecosystem-director/",
+   "source": "ImpactAlpha",
+   "regions": []
+  },
+  {
+   "title": "Vice President of Impact Investing",
+   "organization": "Community Foundation for Greater Atlanta",
+   "location": "Atlanta, GA 30303",
+   "remote": false,
+   "salary": "$225,000 - $255,000",
+   "type": "Full Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/vice-president-of-impact-investing/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Impact Finance – Affordable Housing Real Estate Financial Analyst",
+   "organization": "U.S. Bank",
+   "location": "Multiple Locations",
+   "remote": false,
+   "salary": "$66,640 - $78,400",
+   "type": "Full Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/impact-finance-affordable-housing-real-estate-financial-analyst/",
+   "source": "ImpactAlpha",
+   "regions": []
+  },
+  {
+   "title": "Vice President of Lending, ROC USA Capital",
+   "organization": "ROC USA",
+   "location": "Washington, DC / Remote",
+   "remote": true,
+   "salary": "$150,000 - $180,000",
+   "type": "Full Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/vice-president-of-lending-roc-usa-capital/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Director of Finance & Operations, Europe",
+   "organization": "The Nature Conservancy",
+   "location": "Berlin, Germany",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/director-of-finance-operations-europe/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Analyst, Climate Adaptation & Nature Finance",
+   "organization": "European Bank for Reconstruction and Development (EBRD)",
+   "location": "London, United Kingdom",
+   "remote": false,
+   "salary": "",
+   "type": "Full Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/analyst-climate-adaptation-nature-finance/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "International"
+   ]
+  },
+  {
+   "title": "Real Estate Finance & Investment Specialist",
+   "organization": "Community Preservation Corporation",
+   "location": "Washington DC; Baltimore; Philadelphia",
+   "remote": true,
+   "salary": "$90,000 - $110,000",
+   "type": "Full Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/real-estate-finance-investment-specialist/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US",
+    "International"
+   ]
+  },
+  {
+   "title": "Economic Mobility Fellowship Nominee",
+   "organization": "Aspen Institute",
+   "location": "United States",
+   "remote": true,
+   "salary": "",
+   "type": "Part Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/economic-mobility-fellowship-nominee/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "title": "Senior Associate, Investments & Fund Partnerships",
+   "organization": "Rocky Mountain Institute (RMI)",
+   "location": "Remote, US",
+   "remote": true,
+   "salary": "$84,170 - $103,739",
+   "type": "Full Time",
+   "posted": "2026-11-18",
+   "url": "https://impactalpha.com/job/senior-associate-investments-fund-partnerships-2/",
+   "source": "ImpactAlpha",
+   "regions": [
+    "US"
+   ]
+  },
   {
    "title": "IFI Fellow 2027",
    "organization": "IFI (Innovative Finance International)",
@@ -2473,174 +2876,6 @@
    ]
   },
   {
-   "title": "Independent Trustee",
-   "organization": "Nathan Cummings Foundation",
-   "location": "Flexible (U.S.)",
-   "remote": true,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-23",
-   "url": "https://impactalpha.com/job/independent-trustee/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Director, Housing and Resilience Programs",
-   "organization": "Urban Land Institute",
-   "location": "Washington, DC",
-   "remote": false,
-   "salary": "$90,000 - $100,000",
-   "type": "Full Time",
-   "posted": "2026-10-23",
-   "url": "https://impactalpha.com/job/director-housing-and-resilience-programs/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Associate, Impact Investing (Part-time)",
-   "organization": "Sorenson Impact Institute",
-   "location": "Salt Lake City, UT",
-   "remote": false,
-   "salary": "",
-   "type": "Part Time",
-   "posted": "2026-10-23",
-   "url": "https://impactalpha.com/job/associate-impact-investing-part-time/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Independent Consultant",
-   "organization": "Climate Connectors",
-   "location": "Remote (NY overlap)",
-   "remote": true,
-   "salary": "",
-   "type": "Freelance",
-   "posted": "2026-10-23",
-   "url": "https://impactalpha.com/job/independent-consultant/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Director of Strategic Investment Partnerships and Co-Investments",
-   "organization": "Green Climate Fund",
-   "location": "Incheon, South Korea",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-23",
-   "url": "https://impactalpha.com/job/director-of-strategic-investment-partnerships-and-co-investments/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Vice President of Business Development",
-   "organization": "Confluence Philanthropy",
-   "location": "New York City, NY",
-   "remote": false,
-   "salary": "$160,000 - $170,000",
-   "type": "Full Time",
-   "posted": "2026-10-23",
-   "url": "https://impactalpha.com/job/vice-president-of-business-development/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Finance Associate",
-   "organization": "Geraldine R. Dodge Foundation",
-   "location": "Newark, NJ",
-   "remote": false,
-   "salary": "$75,000 - $85,000",
-   "type": "Full Time",
-   "posted": "2026-10-21",
-   "url": "https://impactalpha.com/job/finance-associate-2/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Associate MENA",
-   "organization": "CrossBoundary",
-   "location": "Dubai, UAE",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-21",
-   "url": "https://impactalpha.com/job/associate-mena/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Renewable Energy Settlement Analyst",
-   "organization": "Microsoft",
-   "location": "Redmond, WA",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-21",
-   "url": "https://impactalpha.com/job/renewable-energy-settlement-analyst/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Sustainable Investments Associate Investment Manager",
-   "organization": "California Public Employees' Retirement System (CalPERS)",
-   "location": "Sacramento County",
-   "remote": false,
-   "salary": "$10,937 - $18,229",
-   "type": "Full Time",
-   "posted": "2026-10-21",
-   "url": "https://impactalpha.com/job/sustainable-investments-associate-investment-manager-5/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Head of Partnerships and Communications",
-   "organization": "Tsao Family Foundation",
-   "location": "Singapore",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-21",
-   "url": "https://impactalpha.com/job/head-of-partnerships-and-communications/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Adviser",
-   "organization": "World Bank Group",
-   "location": "Washington, DC, USA",
-   "remote": false,
-   "salary": "",
-   "type": "Temporary",
-   "posted": "2026-10-21",
-   "url": "https://impactalpha.com/job/adviser/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
    "title": "Investment Banking Intern",
    "organization": "Commerce Bank",
    "location": "St. Louis, MO",
@@ -2666,226 +2901,6 @@
    "source": "CDFI Job Bank",
    "regions": [
     "US"
-   ]
-  },
-  {
-   "title": "Impact Investments MBA Internship",
-   "organization": "Spring Point Partners",
-   "location": "Philadelphia, PA",
-   "remote": false,
-   "salary": "$40",
-   "type": "Internship",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/impact-investments-mba-internship/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Associate, Capital",
-   "organization": "Praxis",
-   "location": "New York, NY",
-   "remote": false,
-   "salary": "$75,000 - $92,500",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/associate-capital-2/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Manager, Internal Operations",
-   "organization": "Praxis",
-   "location": "New York, NY",
-   "remote": false,
-   "salary": "$85,000 - $105,000",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/manager-internal-operations/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Outgoing Agreements and Financial Associate Specialist",
-   "organization": "World Wildlife Fund, Inc.",
-   "location": "Not Specified",
-   "remote": false,
-   "salary": "$59,900 - $74,900",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/outgoing-agreements-and-financial-associate-specialist/",
-   "source": "ImpactAlpha",
-   "regions": []
-  },
-  {
-   "title": "Director of Fundraising and Partnerships",
-   "organization": "Impact Investing Institute",
-   "location": "Old Street, London",
-   "remote": false,
-   "salary": "£67,000 - £76,000",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/director-of-fundraising-and-partnerships/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Senior Investment Associate – Energy Transition-focused Fund",
-   "organization": "Remarkable Ventures",
-   "location": "New York, NY",
-   "remote": false,
-   "salary": "$110,000 - $150,000",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/senior-investment-associate-energy-transition-focused-fund/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Executive Director",
-   "organization": "Climate & Health Funders Coalition",
-   "location": "United Kingdom",
-   "remote": false,
-   "salary": "£170,000 - £190,000",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/executive-director-11/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Impact Capital Managers Mosaic Fellowship",
-   "organization": "Impact Capital Managers",
-   "location": "Multiple Locations",
-   "remote": false,
-   "salary": "$20,000",
-   "type": "Internship",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/impact-capital-managers-mosaic-fellowship/",
-   "source": "ImpactAlpha",
-   "regions": []
-  },
-  {
-   "title": "Senior Investment Manager",
-   "organization": "PI Impact",
-   "location": "Rotterdam, Netherlands",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/senior-investment-manager-3/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Investment Officer: Latin America",
-   "organization": "Enabling Qapital Ltd.",
-   "location": "Quito, Ecuador",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/investment-officer-latin-america/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Director, Inclusive Entrepreneurship",
-   "organization": "Candide Group",
-   "location": "Oakland, California",
-   "remote": true,
-   "salary": "$165,000 - $190,000",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/director-inclusive-entrepreneurship-2/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "title": "Investment Director, Climate Tech",
-   "organization": "Sagana",
-   "location": "India",
-   "remote": true,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/investment-director-climate-tech/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Global People & Operations Manager",
-   "organization": "Circulate Capital",
-   "location": "Singapore",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/global-people-operations-manager/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "SVP/VP of ESG and Impact Advisory (Corporate Sustainability Solutions)",
-   "organization": "Impact Investment Exchange (IIX)",
-   "location": "Jakarta, Indonesia",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/svp-vp-of-esg-and-impact-advisory-corporate-sustainability-solutions/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Senior Vice President, Investor Relations",
-   "organization": "IIX Global",
-   "location": "Singapore",
-   "remote": false,
-   "salary": "",
-   "type": "Full Time",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/senior-vice-president-investor-relations/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
-   ]
-  },
-  {
-   "title": "Associate Director (Finance)",
-   "organization": "Temasek Foundation",
-   "location": "Singapore, Singapore",
-   "remote": false,
-   "salary": "",
-   "type": "",
-   "posted": "2026-10-19",
-   "url": "https://impactalpha.com/job/associate-director-finance/",
-   "source": "ImpactAlpha",
-   "regions": [
-    "International"
    ]
   },
   {
